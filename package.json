@@ -1,0 +1,31 @@
+{
+  "name": "rscguard-x402",
+  "version": "1.0.0",
+  "description": "Zero-AST Next.js App Router, React Server Components & Server Actions leak/auth/SSRF firewall, DTO & withServerAuth hardening synthesizer, and Snyk/Semgrep ($40-$99/seat/mo) TCO alternative via x402 ($0.002 Base USDC), Streamable HTTP MCP & CLI.",
+  "type": "module",
+  "main": "server.js",
+  "bin": {
+    "rscguard-x402": "./bin/cli.mjs"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test/verify.mjs"
+  },
+  "keywords": [
+    "nextjs-security",
+    "react-server-components",
+    "server-actions",
+    "rsc-flight-leak",
+    "cve-2025-29927",
+    "server-only",
+    "ai-agent-tools",
+    "mcp",
+    "x402",
+    "base-usdc"
+  ],
+  "author": "GeWenbo (gewenbo.eth)",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  }
+}

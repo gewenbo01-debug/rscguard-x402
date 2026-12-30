@@ -1,0 +1,16 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.gewenbo01-debug/rscguard-x402",
+  "description": "Next.js App Router, React Server Components & Server Actions leak, auth & SSRF firewall.",
+  "repository": {
+    "url": "https://github.com/gewenbo01-debug/rscguard-x402",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://rscguard.psyverse.fun/mcp"
+    }
+  ]
+}
