@@ -1,5 +1,7 @@
 # RscGuard x402 · Next.js App Router, RSC & Server Actions Firewall
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-gewenbo01-debug-rscguard-x402-451a4c8a/badge.svg)](https://www.tensorblock.co/mcp/servers/github-gewenbo01-debug-rscguard-x402-451a4c8a)
+
 Zero-AST deterministic security firewall for **Next.js App Router**, **React Server Components (RSC)**, and **`'use server'` Server Actions**, available as a web tester, `$0.002` Base USDC x402 API, Streamable HTTP MCP, and zero-network CLI.
 
 ## Links
